@@ -9,9 +9,15 @@ This Python tool is designed for basic network reconnaissance. It marks my trans
 ### Technical Environment
 - **Hardware:** Developed and documented entirely on **iPhone 12 Pro Max**.
 - **Core Logic:** Utilizing the `socket` library to perform TCP handshakes and identify active services.
+- **Core Logic:** Multi-threaded TCP scanning for high-performance reconnaissance.
 
 ### Key Competencies
 *   **Systematic Analysis:** Identifying potential entry points in a network.
 *   **Professional Reliability:** Commitment to thorough testing (Awarded for "Reliability" in my previous career).
 *   **Self-Driven Growth:** Mastering IT fundamentals through mobile-first learning environments.
+*   ## 🚦 How to Use
+Run the script with a target IP address:
+```bash
+python scanner.py 8.8.8.8
+
 
